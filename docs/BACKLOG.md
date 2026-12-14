@@ -1,5 +1,7 @@
 # Godelmann-FAQ — BACKLOG
 
+> **Stand: 14.12.2026 — 0.0.1 test + PROD, neu gebaut mit den gesperrten Paketfassungen** (Sicherheitsupdate `8c6e06d`, `npm audit` 15 → 0; Vollsicherung `/opt/godelmann-faq/backups/20261214-173941`; Go Dietmar „vollautonom"). Bündel 11.279 Byte, Vorschau im Browser ohne Fehler. Bis 14.12. baute `deploy-godelmann.sh` ohne `npm ci` (Pakete vom 02.07.2026).
+
 > Stand: 2026-07-12 (Paket-Version **v0.0.1**)
 > Maintainer: Dietmar Scharf
 >
